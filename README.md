@@ -1,16 +1,67 @@
-# React + Vite
+# 💼 Supritha Gunaga — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website! This project showcases my skills, projects, education, and journey as a Computer Science student.
 
-Currently, two official plugins are available:
+## 🌐 Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Visit my portfolio:
 
-## React Compiler
+[Supritha's Portfolio](https://supritha-portfolio-liart.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 👩‍💻 About Me
 
-## Expanding the ESLint configuration
+## 👩‍💻 About Me
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I'm Supritha Gunaga, a Computer Science student passionate about technology, problem-solving, and building meaningful software projects.
+
+I enjoy learning new technologies and turning ideas into practical solutions. I am currently strengthening my programming skills and exploring software development.
+
+Beyond technology, I also enjoy creating reels and editing video and dance.
+
+## ✨ Features
+
+- Responsive personal portfolio website
+- About Me section
+- Technical skills showcase
+- Project showcase
+- Education timeline
+- Resume download
+- GitHub and LinkedIn links
+- Contact section
+
+## 🛠️ Technologies Used
+
+- React
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Git
+- GitHub
+- Vercel
+
+## 🌈 Beyond Code
+
+🎬 Reels & Content Creation &nbsp; | &nbsp; ✂️ Video Editing &nbsp; | &nbsp; 🎤 Singing &nbsp; | &nbsp; 💃 Dancing
+## 📂 Featured Projects
+
+### 🌊 Flood Susceptibility Mapping
+
+A flood susceptibility mapping system developed using geospatial factors and a Random Forest model to identify areas with different levels of flood susceptibility.
+
+**Technologies:** Google Earth Engine, Random Forest, Geospatial Analysis, Python
+
+[View Project Repository](https://github.com/suprithagunaga/flood-susceptibility-mapping)
+
+### 🖼️ Image Captioning Application
+
+An application that generates meaningful text descriptions for images using deep learning and computer vision techniques.
+
+**Technologies:** Python, Deep Learning, Computer Vision
+
+## 🚀 Running the Project Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/suprithagunaga/supritha-portfolio.git
