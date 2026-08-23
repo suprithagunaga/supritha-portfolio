@@ -10,8 +10,6 @@ Visit my portfolio:
 
 ## 👩‍💻 About Me
 
-## 👩‍💻 About Me
-
 I'm Supritha Gunaga, a Computer Science student passionate about technology, problem-solving, and building meaningful software projects.
 
 I enjoy learning new technologies and turning ideas into practical solutions. I am currently strengthening my programming skills and exploring software development.
