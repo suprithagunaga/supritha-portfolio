@@ -40,7 +40,7 @@ Beyond technology, I also enjoy creating reels and editing video and dance.
 
 ## 🌈 Beyond Code
 
-🎬 Reels & Content Creation &nbsp; | &nbsp; ✂️ Video Editing &nbsp; | &nbsp; 💃 Dancing| &nbsp; 🎤 Singing &nbsp
+🎬 Reels & Content Creation &nbsp; | &nbsp; ✂️ Video Editing &nbsp; | &nbsp; 💃 Dancing | &nbsp; 🎤 Singing &nbsp
 ## 📂 Featured Projects
 
 ### 🌊 Flood Susceptibility Mapping
