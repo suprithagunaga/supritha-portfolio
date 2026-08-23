@@ -1,4 +1,5 @@
 import "./App.css";
+import profileImage from "./assets/supritha.jpg";
 
 function App() {
   return (
@@ -55,10 +56,10 @@ function App() {
         <div className="hero-visual">
           <div className="profile-card">
   <img
-    src="/src/assets/supritha.jpg"
-    alt="Supritha Gunaga"
-    className="profile-image"
-  />
+  src={profileImage}
+  alt="Supritha Gunaga"
+  className="profile-image"
+/>
   <p>Building ideas into reality.</p>
 </div>
         </div>
