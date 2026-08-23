@@ -74,17 +74,22 @@ function App() {
 
         <div className="about-content">
           <div className="about-text">
-            <p>
-              I'm Supritha, a Computer Science student with a passion for
-              technology, problem-solving, and building meaningful projects.
-            </p>
+  <p>
+    I'm Supritha, a Computer Science student with a passion for
+    technology, problem-solving, and building meaningful projects.
+  </p>
 
-            <p>
-              I enjoy learning new technologies and turning ideas into
-              practical solutions. I'm currently strengthening my programming
-              skills and exploring software development.
-            </p>
-          </div>
+  <p>
+    I enjoy learning new technologies and turning ideas into
+    practical solutions. I'm currently strengthening my programming
+    skills and exploring software development.
+  </p>
+
+  <p>
+    Beyond code, I enjoy creating reels, video editing, dancing,
+    and singing — the creative side of me that keeps me inspired.
+  </p>
+</div>
 
           <div className="about-stats">
             <div className="stat-card">
@@ -145,6 +150,8 @@ function App() {
           </div>
         </div>
       </section>
+    
+
             {/* Projects Section */}
       <section className="projects" id="projects">
         <p className="section-tag">MY WORK</p>
