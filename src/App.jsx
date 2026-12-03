@@ -44,7 +44,7 @@ function App() {
   </a>
 
   <a
-    href="/Supritha_resume.pdf"
+    href="/Supritha-resume.pdf"
     download
     className="secondary-button"
   >
@@ -152,81 +152,117 @@ function App() {
       </section>
     
 
-            {/* Projects Section */}
-      <section className="projects" id="projects">
-        <p className="section-tag">MY WORK</p>
+  
+{/* Projects Section */}
+<section className="projects" id="projects">
+  <p className="section-tag">MY WORK</p>
 
-        <h2 className="section-title">
-          Things I've <span>built.</span>
-        </h2>
+  <h2 className="section-title">
+    Things I've <span>built.</span>
+  </h2>
 
-        <div className="projects-grid">
+  <div className="projects-grid">
 
-          {/* Project 1 */}
-          <div className="project-card">
-            <div className="project-number">01</div>
+    {/* Project 1 */}
+    <div className="project-card">
+      <div className="project-number">01</div>
 
-            <div className="project-content">
-              <h3>Flood Susceptibility Mapping</h3>
+      <div className="project-content">
+        <h3>CodeTrace – Java Code Similarity Analyzer</h3>
 
-                  <p>
-      Developed a flood susceptibility mapping system using
-      Google Earth Engine, 17 geospatial variables, and a
-      Random Forest model. The project also incorporates
-      uncertainty analysis, conformal calibration, and
-      ROC-AUC evaluation.
-    </p>
+        <p>
+          Developed a code similarity analyzer to identify similarities
+          between source code files. Built using a Spring Boot backend
+          and React.js frontend, implementing Winnowing fingerprinting
+          and Jaccard similarity techniques.
+        </p>
 
-             <div className="project-tech">
-      <span>Google Earth Engine</span>
-      <span>Random Forest</span>
-      <span>Geospatial Analysis</span>
-      <span>Conformal Calibration</span>
+        <div className="project-tech">
+          <span>Java</span>
+          <span>Spring Boot</span>
+          <span>React.js</span>
+          <span>PostgreSQL</span>
+          <span>Winnowing</span>
+          <span>Jaccard Similarity</span>
+        </div>
+
+        <a
+          href="https://github.com/suprithagunaga/CodeTrace"
+          target="_blank"
+          rel="noreferrer"
+          className="project-link"
+        >
+          View Project ↗
+        </a>
+      </div>
     </div>
 
-              <a
-  href="https://github.com/suprithagunaga/flood-susceptibility-mapping"
-  target="_blank"
-  rel="noreferrer"
-  className="project-link"
->
-  View Project ↗
-</a>
-            </div>
-          </div>
+    {/* Project 2 */}
+    <div className="project-card">
+      <div className="project-number">02</div>
 
-          {/* Project 2 */}
-          <div className="project-card">
-            <div className="project-number">02</div>
+      <div className="project-content">
+        <h3>CaptionAI - AI Image Captioning</h3>
 
-            <div className="project-content">
-              <h3>Image Captioning Application</h3>
+        <p>
+          Developed an application that generates meaningful text
+          descriptions for images using deep learning and
+          image understanding techniques.
+        </p>
 
-              <p>
-                Developed an application that generates meaningful text
-                descriptions for images using deep learning and
-                image understanding techniques.
-              </p>
-
-              <div className="project-tech">
-                <span>Python</span>
-                <span>Deep Learning</span>
-                <span>Computer Vision</span>
-              </div>
-
-              <a
-  href="https://drive.google.com/file/d/1TeMTIFlF21eZuszhte9zjHxE6Xjbp70O/view?usp=drive_link"
-  target="_blank"
-  rel="noreferrer"
-  className="project-link"
->
-  View Project ↗
-</a>
-            </div>
-          </div>
-
+        <div className="project-tech">
+          <span>Python</span>
+          <span>Deep Learning</span>
+          <span>Computer Vision</span>
         </div>
-      </section>
+
+        <a
+          href="https://github.com/suprithagunaga/CaptionAI"
+          target="_blank"
+          rel="noreferrer"
+          className="project-link"
+        >
+          View Project ↗
+        </a>
+      </div>
+    </div>
+
+    {/* Project 3 */}
+    <div className="project-card">
+      <div className="project-number">03</div>
+
+      <div className="project-content">
+        <h3>SamudraUQ - Uncertainty Analysis of Flood Susceptibility Mapping</h3>
+
+        <p>
+          Developed a flood susceptibility mapping system using
+          Google Earth Engine, 17 geospatial variables, and a
+          Random Forest model. The project also incorporates
+          uncertainty analysis, conformal calibration, and
+          ROC-AUC evaluation.
+        </p>
+
+        <div className="project-tech">
+          <span>Google Earth Engine</span>
+          <span>Random Forest</span>
+          <span>Geospatial Analysis</span>
+          <span>Conformal Calibration</span>
+        </div>
+
+        <a
+          href="https://github.com/suprithagunaga/flood-susceptibility-mapping"
+          target="_blank"
+          rel="noreferrer"
+          className="project-link"
+        >
+          View Project ↗
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
       {/* Education Section */}
 <section className="education" id="education">
   <p className="section-tag">MY JOURNEY</p>
